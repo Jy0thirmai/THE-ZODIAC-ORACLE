@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>THE ZODIAC ORACLE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+
+<body>
+    <h1>THE ZODIAC ORACLE</h1>
+    <p>Discover your zodiac across different cultures and astrology systems</p>
+    <div class="card">
+        <input type="date" id="dob">
+        <button onclick="getZodiac()"> Reveal My Zodiac</button>
+        <div>
+            <h3>Western Zodiac</h3>
+            <div id="western" class="result-card"></div>
+        </div>
+
+        <div>
+            <h3>Chinese Zodiac</h3>
+            <div id="chinese" class="result-card"></div>
+        </div>
+
+        <div>
+            <h3>Indian Astrology</h3>
+            <div id="indian" class="result-card"></div>
+        </div>
+
+        <div>
+            <h3>Tree Sign</h3>
+            <div id="tree" class="result-card"></div>
+        </div>
+
+        <div>
+            <h3>Flower Sign</h3>
+            <div id="flower" class="result-card"></div>
+        </div>
+
+        <div>
+            <h3>Star Sign</h3>
+            <div id="star" class="result-card"></div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <footer>
+        <p>
+            Disclaimer: This zodiac prediction is created for entertainment purposes only
+            and is not based on scientific evidence.
+        </p>
+    </footer>
+</body>
+
+</html>
